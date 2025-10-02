@@ -2,10 +2,9 @@
 <p align="center"><strong>Website Development · Cloud Engineering · Artificial Intelligence</strong></p>
 
 <p align="center">
-  <a href="https://github.com/<USERNAME>?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/<USERNAME>?label=Followers&style=flat"></a>
-  <a href="https://github.com/<USERNAME>"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=<USERNAME>&style=flat&color=0e75b6"></a>
-  <a href="https://www.linkedin.com/in/<your-linkedin-handle>/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin"></a>
-  <a href="mailto:<your.email>@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-informational?logo=gmail"></a>
+  <a href="https://github.com/ArthurGvP123"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=<USERNAME>&style=flat&color=0e75b6"></a>
+  <a href="[https://www.linkedin.com/in/<your-linkedin-handle>/](https://www.linkedin.com/in/arthur-gregorius-pongoh-125322248/)"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin"></a>
+  <a href="arthurgregorius333@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-informational?logo=gmail"></a>
 </p>
 
 ---
