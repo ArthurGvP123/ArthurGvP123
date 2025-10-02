@@ -14,7 +14,7 @@
 
 I am a results-driven engineer focused on building robust web applications, scalable cloud infrastructure, and practical AI systems.  
 Currently, I am a **final-semester Computer Engineering student at Universitas Negeri Semarang (UNNES)**.  
-My work blends hands-on implementation with rigorous evaluation—shipping production features while instrumenting reliability, security, and performance from day one.
+My work blends hands-on implementation with rigorous evaluation, shipping production features while instrumenting reliability, security, and performance from day one.
 
 - 🌐 **Web Development:** From clean front-end UX to secure, maintainable back-ends and APIs.  
 - ☁️ **Cloud Engineering:** Containerization, orchestration, IaC, monitoring, and CI/CD.  
