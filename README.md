@@ -2,16 +2,19 @@
 <p align="center"><strong>Website Development · Cloud Engineering · Artificial Intelligence</strong></p>
 
 <p align="center">
-  <a href="https://github.com/ArthurGvP123"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=<USERNAME>&style=flat&color=0e75b6"></a>
-  <a href="[https://www.linkedin.com/in/<your-linkedin-handle>/](https://www.linkedin.com/in/arthur-gregorius-pongoh-125322248/)"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin"></a>
-  <a href="arthurgregorius333@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-informational?logo=gmail"></a>
+  <a href="https://github.com/ArthurGvP123?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ArthurGvP123?label=Followers&style=flat"></a>
+  <a href="https://github.com/ArthurGvP123"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=ArthurGvP123&style=flat&color=0e75b6"></a>
+  <a href="https://www.linkedin.com/in/arthur-gregorius-pongoh-125322248/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin"></a>
+  <a href="mailto:arthurgregorius333@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-informational?logo=gmail"></a>
 </p>
 
 ---
 
 ## About Me
 
-I am a results-driven engineer focused on building robust web applications, scalable cloud infrastructure, and practical AI systems. My work blends hands-on implementation with rigorous evaluation—shipping production features while instrumenting reliability, security, and performance from day one.
+I am a results-driven engineer focused on building robust web applications, scalable cloud infrastructure, and practical AI systems.  
+Currently, I am a **final-semester Computer Engineering student at Universitas Negeri Semarang (UNNES)**.  
+My work blends hands-on implementation with rigorous evaluation—shipping production features while instrumenting reliability, security, and performance from day one.
 
 - 🌐 **Web Development:** From clean front-end UX to secure, maintainable back-ends and APIs.  
 - ☁️ **Cloud Engineering:** Containerization, orchestration, IaC, monitoring, and CI/CD.  
@@ -25,7 +28,7 @@ I value clarity, maintainability, and measurable impact.
 
 - **Full-Stack Web:** React/Next.js · TypeScript · Node.js/Express · Laravel/CodeIgniter  
 - **Cloud & DevOps:** Docker · Kubernetes · GitHub Actions · Terraform · Ansible · Linux  
-- **AI/ML:** Python · PyTorch · TensorFlow · OpenCV · Model evaluation (ROC/PR, confusion matrix)
+- **AI/ML:** Python · PyTorch · TensorFlow · OpenCV
 
 ---
 
@@ -77,20 +80,6 @@ I value clarity, maintainability, and measurable impact.
 
 ---
 
-## Highlights (Quick Links)
-
-- 🔧 **Starter Templates:** Full-stack boilerplates with CI/CD and Docker.  
-- 📈 **Observability:** Prometheus/Grafana dashboards and alerting examples.  
-- 🧪 **ML Evaluation:** Reproducible notebooks for model benchmarking.  
-
-| Area | Repository | Summary |
-|---|---|---|
-| Web | [`<project-1>`](https://github.com/<USERNAME>/<project-1>) | Production-grade Next.js app with API, auth, and testing. |
-| Cloud | [`<project-2>`](https://github.com/<USERNAME>/<project-2>) | Terraform + Kubernetes stack with GitHub Actions pipelines. |
-| AI | [`<project-3>`](https://github.com/<USERNAME>/<project-3>) | Computer vision model training + evaluation toolkit. |
-
----
-
 ## How I Work
 
 - **Engineering Standards:** typed code, meaningful tests, CI-enforced checks, code review discipline.  
@@ -102,21 +91,20 @@ I value clarity, maintainability, and measurable impact.
 ## GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=<USERNAME>&show_icons=true&count_private=true&hide=issues&theme=default" alt="GitHub Stats">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=<USERNAME>&theme=default" alt="GitHub Streak">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ArthurGvP123&show_icons=true&count_private=true&hide=issues&theme=default" alt="GitHub Stats">
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=ArthurGvP123&theme=default" alt="GitHub Streak">
 </p>
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=<USERNAME>&layout=compact&langs_count=8&hide=html,css&theme=default" alt="Top Languages">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArthurGvP123&layout=compact&langs_count=8&hide=html,css&theme=default" alt="Top Languages">
 </p>
 
 ---
 
 ## Let’s Connect
 
-- 🌍 Portfolio: <https://<your-portfolio-site>/>  
-- 💼 LinkedIn: <https://www.linkedin.com/in/<your-linkedin-handle>/>  
-- ✉️ Email: <your.email>@gmail.com
+- ✉️ Email: <arthurgregorius333@gmail.com>  
+- 💼 LinkedIn: <https://www.linkedin.com/in/arthur-gregorius-pongoh-125322248/>  
+- 🐙 GitHub: <https://github.com/ArthurGvP123>
 
-<!-- Minimal footer -->
 <p align="center"><sub>“Build clearly, automate early, evaluate honestly.”</sub></p>
